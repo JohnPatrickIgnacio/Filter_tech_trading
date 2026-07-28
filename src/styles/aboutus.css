@@ -1,0 +1,121 @@
+.about {
+    background: #081325;
+    padding: 120px 0;
+}
+
+.about-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 52px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.blue {
+    color: #1ea5ff;
+}
+
+.red {
+    color: #ff2d2d;
+}
+
+/* History */
+.history-card {
+    max-width: 900px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+/* Mission & Vision */
+.mission-vision {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+
+    margin-bottom: 40px;
+}
+
+.mission-vision .about-card {
+    flex: 1;
+}
+
+.mission-vision .about-card:first-child {
+    text-align: left;
+}
+
+.mission-vision .about-card:last-child {
+    text-align: left;
+}
+
+.about-card h3 {
+    color: #1ea5ff;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.red-title {
+    color: #ff2d2d !important;
+}
+
+.about-card p {
+    color: white;
+    font-size: 21px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.about-card span {
+    color: #1ea5ff;
+    font-weight: 700;
+}
+
+.about-btn {
+    margin-top: 10px;
+    padding: 18px 45px;
+    border: none;
+    border-radius: 50px;
+    background: #ff2d2d;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.about-btn:hover {
+    transform: translateY(-5px);
+    background: #e31c24;
+}
+
+@media (max-width: 768px) {
+    .mission-vision {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .mission-vision .about-card {
+        text-align: center !important;
+    }
+
+    .about h2 {
+        font-size: 42px;
+    }
+
+    .about-card h3 {
+        font-size: 28px;
+    }
+
+    .about-card p {
+        font-size: 18px;
+    }
+}
